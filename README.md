@@ -1,44 +1,85 @@
-<h3 align="center">
-	<img src="https://raw.githubusercontent.com/jaigansa/jaigansa/main/assets/logos/jaigansa.png" width="100" alt="Logo"/><br/>
-	<img src="https://raw.githubusercontent.com/jaigansa/jaigansa/main/assets/misc/transparent.png" height="30" width="0px"/>
-	Vanakam! This is <a href="https://jaigansa.github.io">JaiGanesh!</a>
-	<img src="https://raw.githubusercontent.com/jaigansa/jaigansa/main/assets/misc/transparent.png" height="30" width="0px"/>
-</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jaigansa/jaigansa/main/assets/palette/palette.png" alt="jaigansa palette" width="400" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/hero-light.svg">
+  <img alt="JaiGanesh — Web Development, UI & Graphic Design, Open Source" src="./assets/banners/hero-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-	<a href="https://github.com/jaigansa/jaigansa/stargazers">
-		<img alt="Stargazers" src="https://img.shields.io/github/stars/jaigansa?style=for-the-badge&logo=starship&color=C9CBFF&logoColor=D9E0EE&labelColor=302D41">
-  </a>
-	<a href="https://github.com/jaigansa/kanaku/releases/latest">
-		<img alt="Releases" src="https://img.shields.io/github/release/jaigansa/jaigansa.svg?style=for-the-badge&logo=github&color=F2CDCD&logoColor=D9E0EE&labelColor=302D41"/>
-  </a>
-	<a href="https://github.com/jaigansa/jaigansa/issues">
-		<img alt="Issues" src="https://img.shields.io/github/issues/jaigansa/jaigansa?style=for-the-badge&logo=gitbook&color=B5E8E0&logoColor=D9E0EE&labelColor=302D41">
-  </a>
-	<a href="https://discord.com/servers/1198109698046566410">
-		<img alt="Discord" src="https://img.shields.io/discord/1198109698046566410?style=for-the-badge&logo=discord&color=DDB6F2&logoColor=D9E0EE&labelColor=302D41">
-  </a>
-</p>
+<br/><br/>
 
-&nbsp;
+<a href="https://jaigansa.github.io">
+  <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-jaigansa.github.io-FF440D?style=for-the-badge&logo=githubpages&logoColor=FFFFFF&labelColor=161B22">
+</a>
+<a href="https://github.com/jaigansa?tab=repositories">
+  <img alt="Repositories" src="https://img.shields.io/badge/Projects-Repositories-21262D?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22">
+</a>
+<a href="https://github.com/jaigansa?tab=followers">
+  <img alt="Followers" src="https://img.shields.io/github/followers/jaigansa?style=for-the-badge&logo=github&label=Followers&color=21262D&logoColor=F0F6FC&labelColor=161B22">
+</a>
+<a href="https://discord.com/servers/1198109698046566410">
+  <img alt="Discord Community" src="https://img.shields.io/discord/1198109698046566410?style=for-the-badge&logo=discord&label=Community&color=5865F2&logoColor=FFFFFF&labelColor=161B22">
+</a>
 
-<p align="center">
-  Welcome to my GitHub profile! This space captures my learning journey. In the future, I'll be sharing awesome projects here. Stay tuned!
-</p>
+</div>
 
-<p align="center">
-  Join our community!
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/divider-light.svg">
+  <img alt="" src="./assets/banners/divider-dark.svg" width="100%">
+</picture>
+
+### About
+
+I'm **JaiGanesh** — a developer focused on clean web architecture, thoughtful UI design, and building in the open. This profile brings together my ongoing experiments, web projects, and open-source work.
+
+| Area | Current Focus |
+| :--- | :--- |
+| **Engineering** | Full-stack web development, clean JavaScript & Python fundamentals |
+| **Design** | Minimalist user interfaces, visual systems, and graphic design |
+| **Community** | Learning in public, contributing to open source, and collaborating on Discord |
+
+---
+
+### Featured Projects
+
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+| **size** | Size project and source repository | [jaigansa/size](https://github.com/jaigansa/size) |
+| **vector** | Vector project and source repository | [jaigansa/vector](https://github.com/jaigansa/vector) |
+
+---
+
+### Core Toolkit
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
-* 🔭 I’m currently working on building cool projects and improving my developer skills.
-* 🌱 I’m currently learning full-stack development and open-source contribution.
-* 💬 Ask me about web development, open-source, or tech in general!
+### Explore
 
----
+| Space | Description | Link |
+| :--- | :--- | :--- |
+| **Website** | Personal site & showcase | [jaigansa.github.io](https://jaigansa.github.io) |
+| **Repositories** | Web apps, utilities, and code experiments | [github.com/jaigansa](https://github.com/jaigansa?tab=repositories) |
+| **Community** | Chat, share projects, and collaborate | [Join Discord](https://discord.com/servers/1198109698046566410) |
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/divider-light.svg">
+  <img alt="" src="./assets/banners/divider-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <sub>Built with focus · Always learning, always shipping.</sub>
+</p>
