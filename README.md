@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banners/hero-light.svg">
-  <img alt="JaiGanesh — Web Development, UI & Graphic Design, Open Source" src="./assets/banners/hero-dark.svg" width="100%">
+  <img alt="JAI GANESH — Web Development, UI & Graphic Design, Open Source" src="./assets/banners/hero-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
@@ -33,7 +33,7 @@
 
 ### About
 
-I'm **JaiGanesh** — a developer focused on clean web architecture, thoughtful UI design, and building in the open. This profile brings together my ongoing experiments, web projects, and open-source work.
+I'm **JAI GANESH** — a developer focused on clean web architecture, thoughtful UI design, and building in the open. This profile brings together my ongoing experiments, web projects, and open-source work.
 
 | Area | Current Focus |
 | :--- | :--- |
